@@ -1,0 +1,96 @@
+/* List.css */
+
+/* Body/parent styles */
+.main {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #f7f9fc;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+/* Input field */
+.main input[type="text"] {
+  width: 80%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 2px solid #ddd;
+  border-radius: 50px;
+  outline: none;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.main input[type="text"]:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74,144,226,0.4);
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  margin: 10px 5px 20px 5px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.add {
+  background: #4a90e2;
+  color: white;
+}
+
+.add:hover {
+  background: #357ab8;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(74,144,226,0.3);
+}
+
+.clr {
+  background: #e94f4f;
+  color: white;
+}
+
+.clr:hover {
+  background: #c13b3b;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(233,79,79,0.3);
+}
+
+/* Task list */
+.list {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* List items */
+.list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  padding: 12px 15px;
+  margin: 8px 0;
+  background: #f0f4f8;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+
+.list li:hover {
+  background: #d9e2f0;
+  transform: translateX(5px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
