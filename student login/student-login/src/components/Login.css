@@ -1,0 +1,135 @@
+.main {
+    
+    height: 600px;
+    width: 1000px;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+}
+
+.text {
+    background-image: url(../assets/Sprinkle.svg);
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 40%;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: 700;
+
+    color: white;
+    margin: 40px 30px;
+    letter-spacing: 1px;
+}
+
+.welcome {
+    color: white;
+    margin-top: 120px;
+    margin-left: 40px;
+    margin-bottom: 20px;
+    font-size: 3.5em;
+    font-family: "Segoe UI", sans-serif;
+    line-height: 1.2;
+}
+
+.welcome p {
+    font-weight: 700;
+}
+
+.welcome-mess {
+    color: white;
+    font-family: "Segoe UI", sans-serif;
+    margin-left: 40px;
+    opacity: 0.85;
+    font-size: 18px;
+}
+
+.view-more {
+    padding: 12px 40px;
+    border-radius: 30px;
+    margin: 25px 40px;
+    font-weight: 600;
+    color: rgb(1, 1, 110);
+    font-family: "Segoe UI", sans-serif;
+    font-size: 16px;
+    background: #fff;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.view-more:hover {
+    background: rgb(1, 1, 110);
+    color: white;
+}
+
+.form {
+    font-family: "Segoe UI", sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    padding: 20px;
+}
+
+.form-elements {
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    padding: 40px 50px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(50px);
+}
+
+
+
+.form-elements input {
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+
+.form-elements input:focus {
+    border: 2px solid rgb(1, 1, 110);
+    box-shadow: 0 0 8px rgba(1, 1, 110, 0.5);
+}
+
+.form-elements button {
+    background: #690525;
+background: linear-gradient(110deg, rgba(105, 5, 37, 1) 24%, rgba(74, 9, 121, 1) 61%, rgba(0, 212, 255, 1) 92%);
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.8s ease;
+}
+
+.form-elements button:hover {
+    background: rgb(1, 1, 110);
+    color: white;
+}
+
+.form-elements button:active{
+    transform: scale(.9);
+}
+
+.form-elements h6{
+    font-size: 15px;
+    margin-top: -20px;
+    text-align: right;
+    
+}

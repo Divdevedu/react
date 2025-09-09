@@ -1,0 +1,13 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #020024;
+background: linear-gradient(189deg, rgba(2, 0, 36, 0.951) 12%, rgba(9, 9, 121, 1) 40%, rgb(2, 128, 154) 63%);
+}
